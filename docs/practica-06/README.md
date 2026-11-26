@@ -133,17 +133,23 @@ Finalmente se revisan los resultados obtenidos y se verifica directamente en el 
 
 Las evidencias de las tres topologías se encuentran organizadas en diferentes carpetas dentro de:
 
-**practica-06/Evidencias**
+**Topologia 1**
 
-Se incluyen capturas de:
+![Evidencia](./Evidencias/Topologia1/1.PNG)
 
-- Las tres topologías en GNS3.
-- La configuración de las interfaces.
-- La conexión Telnet.
-- La ejecución de los scripts.
-- El resultado de `show ip interface brief`.
-- El resultado de `show ip route`.
-- Las pruebas de conectividad entre las redes.
+![Evidencia](./Evidencias/Topologia1/6.PNG)
+
+**Topologia 2**
+
+![Evidencia](./Evidencias/Topologia2/1.PNG)
+
+![Evidencia](./Evidencias/Topologia2/6.PNG)
+
+**Topologia 3**
+
+![Evidencia](./Evidencias/Topologia3/1.PNG)
+
+![Evidencia](./Evidencias/Topologia3/6.PNG)
 
 ## 8. Problemas presentados y soluciones aplicadas
 
