@@ -60,11 +60,11 @@ La preparación del entorno de trabajo integró el uso de Python y VS Code para 
 ## Avance del proyecto integrador
 
 ### Práctica 1
-Preparación de la estación de automatización de redes.
+**Preparación de la estación de automatización de redes.**
 Estado: Completada.
 
 ### Práctica 2
-Construcción de la red simulada en GNS3.
+**Construcción de la red simulada en GNS3.**
 Estado: Completada.
 
 **Infraestructura construida:**
@@ -79,7 +79,7 @@ Estado: Completada.
 Desarrollo de scripts y herramientas para automatizar tareas sobre la infraestructura de red.
 
 ### Práctica 3
-Primer programa de Python para representar información de dispositivos.
+**Primer programa de Python para representar información de dispositivos.**
 Estado: Completada.
 
 Se creó un programa en Python que representa y muestra la información
@@ -97,8 +97,15 @@ Se identificaron y analizaron recursos de documentación y comunidades relaciona
 Continuar el desarrollo de programas en Python y utilizar los recursos técnicos investigados para resolver problemas durante su implementación.
 
 ### Práctica 5
+**Mi primer script en Python para la automatización de redes.**
 Estado: Completada.
 
 En esta práctica se trabajó con un script de Python para conectarse mediante Telnet a un router Cisco en GNS3, aplicar configuraciones y verificar los cambios realizados. Entre las tareas contempladas se encuentran la creación de las interfaces Loopback0 y Loopback1, así como la configuración de OSPF.
 
 Esta actividad da continuidad a las prácticas anteriores: aprovecha el entorno de desarrollo preparado en la Práctica 1, la infraestructura de red construida en la Práctica 2, los conocimientos de programación adquiridos en la Práctica 3 y los recursos técnicos investigados en la Práctica 4. De esta manera, el proyecto avanza hacia la automatización de tareas de administración de red mediante Python.
+
+### Práctica 6
+**Más scripts en Python para la automatización de redes.**
+Estado: Completada.
+
+En esta práctica se desarrollaron tres scripts en Python para conectarse mediante Telnet a routers Cisco en GNS3 y automatizar tareas de configuración y consulta. Se trabajó con tres topologías diferentes: dos routers, una LAN y dos redes interconectadas.
