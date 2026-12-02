@@ -1,37 +1,44 @@
 [
-  {
-    "id": 1,
-    "nombre": "R1",
-    "tipo": "Router",
-    "ip": "192.168.30.1",
-    "estado": "Activo"
-  },
-  {
-    "id": 2,
-    "nombre": "SW1",
-    "tipo": "Switch",
-    "ip": "none",
-    "estado": "Activo"
-  },
-  {
-    "id": 3,
-    "nombre": "SW2",
-    "tipo": "Switch",
-    "ip": "none",
-    "estado": "Activo"
-  },
-  {
-    "id": 4,
-    "nombre": "PC1",
-    "tipo": "Host",
-    "ip": "192.168.30.10",
-    "estado": "Activo"
-  },
-  {
-    "id": 5,
-    "nombre": "PC2",
-    "tipo": "Host",
-    "ip": "192.168.40.10",
-    "estado": "Activo"
-  }
+    {
+        "id": 2,
+        "nombre": "SW1",
+        "tipo": "Switch",
+        "ip": "none",
+        "estado": "Activo"
+    },
+    {
+        "id": 3,
+        "nombre": "SW2",
+        "tipo": "Switch",
+        "ip": "none",
+        "estado": "Activo"
+    },
+    {
+        "id": 4,
+        "nombre": "PC1",
+        "tipo": "Host",
+        "ip": "192.168.30.10",
+        "estado": "Activo"
+    },
+    {
+        "id": 5,
+        "nombre": "PC2",
+        "tipo": "Host",
+        "ip": "192.168.40.10",
+        "estado": "Activo"
+    },
+    {
+        "id": 6,
+        "nombre": "Router-R3",
+        "tipo": "Router",
+        "ip": "192.168.1.5",
+        "estado": "Activo"
+    },
+    {
+        "id": 7,
+        "nombre": "Router-R3",
+        "tipo": "Router",
+        "ip": "192.168.1.5",
+        "estado": "Activo"
+    }
 ]
