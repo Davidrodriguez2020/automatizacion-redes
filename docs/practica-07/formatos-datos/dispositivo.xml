@@ -1,0 +1,7 @@
+<dispositivo>
+    <id>1</id>
+    <nombre>R1</nombre>
+    <tipo>Router</tipo>
+    <ip>192.168.30.1</ip>
+    <estado>Activo</estado>
+</dispositivo>
