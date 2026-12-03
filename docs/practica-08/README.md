@@ -35,11 +35,17 @@ En  la terminal ingresamos el siguiente comando para iniciar la instalacion de F
 
 Luego, una vez instalado, lo iniciamos con este comando:
 
-**python src/api/app.py**
 
-Dandonos asi el enlace para acceder a la api.
+## 5. Ejecutar Flask
+Con el entorno virtual activado, iniciamos la aplicación desde la raíz del repositorio:
 
-## 5.Descripcion de cada endpoint
+```bash
+python src/api/app.py
+```
+
+La terminal mostrará la dirección donde corre la API (`http://127.0.0.1:5000/`). Al abrirla en el navegador debe aparecer el mensaje "Funcionando".
+
+## 6.Descripcion de cada endpoint
 
 - *GET /:* Verifica que el servicio está en ejecución.
 
@@ -53,7 +59,7 @@ Dandonos asi el enlace para acceder a la api.
 
 - *DELETE /api/dispositivos/<int:id>:* Elimina un dispositivo por id (200 si se elimina, 404 si no existe).
 
-## 6. Operaciones CRUD
+## 7. Operaciones CRUD
 
  - *Create (POST):* Recibe un JSON con los datos del dispositivo, valida los campos requeridos, genera el siguiente id disponible y guarda el registro en data/dispositivos.json.
 
@@ -63,7 +69,7 @@ Dandonos asi el enlace para acceder a la api.
 
  - *Delete (DELETE):* Localiza el dispositivo por id, lo elimina de la lista y persiste el cambio en data/dispositivos.json.
 
- ## 7. Ejemplos de solicitudes y respuestas
+ ## 8. Ejemplos de solicitudes y respuestas
  - GET /api/dispositivos 
    - Respuesta 200: lista JSON de dispositivos.
 
@@ -76,7 +82,7 @@ Dandonos asi el enlace para acceder a la api.
   - DELETE /api/dispositivos/1 
     * Respuesta 200 confirmando la eliminación.
 
-## 8. Evidencias de ejecución
+## 9. Evidencias de ejecución
 
 ### Ejecución de Flask
 ![Ejecución de la aplicación Flask](evidencia/1.PNG)
@@ -92,7 +98,7 @@ Dandonos asi el enlace para acceder a la api.
 ### Resultados de pruebas unitarias
 ![Ejecución de unittest](evidencia/9.PNG)
 
-## 9. Concluciones
+## 10.. Concluciones
 
 *Eder Alexander Austria Mendoza*
 

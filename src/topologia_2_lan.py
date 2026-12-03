@@ -1,11 +1,12 @@
 import asyncio
 import telnetlib3
+import getpass
 
 
 HOST = "192.168.43.2"
 PORT = 23
 USERNAME = "admin"
-PASSWORD = "cisco"
+PASSWORD = getpass.getpass("Contraseña del router: ")
 
 
 async def conectar_router():
