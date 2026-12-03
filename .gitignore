@@ -15,3 +15,5 @@
 venv/
 automatizacion-redes/venv/
 automatizacion-redes/automatizacion-redes/
+__pycache__/
+*.pyc

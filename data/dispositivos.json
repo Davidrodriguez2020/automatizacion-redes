@@ -1,16 +1,9 @@
 [
     {
-        "id": 2,
-        "nombre": "SW1",
-        "tipo": "Switch",
-        "ip": "none",
-        "estado": "Activo"
-    },
-    {
         "id": 3,
-        "nombre": "SW2",
-        "tipo": "Switch",
-        "ip": "none",
+        "nombre": "Router-R1",
+        "tipo": "Router",
+        "ip": "192.168.1.1",
         "estado": "Activo"
     },
     {
@@ -28,17 +21,24 @@
         "estado": "Activo"
     },
     {
-        "id": 6,
+        "id": 7,
         "nombre": "Router-R3",
         "tipo": "Router",
         "ip": "192.168.1.5",
         "estado": "Activo"
     },
     {
-        "id": 7,
+        "id": 8,
         "nombre": "Router-R3",
         "tipo": "Router",
         "ip": "192.168.1.5",
+        "estado": "Activo"
+    },
+    {
+        "id": 10,
+        "nombre": "Router-R5",
+        "tipo": "Router",
+        "ip": "192.168.1.7",
         "estado": "Activo"
     }
 ]

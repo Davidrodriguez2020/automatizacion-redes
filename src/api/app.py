@@ -44,6 +44,22 @@ def validar_payload_dispositivo(datos):
     return None
 
 
+@app.errorhandler(404)
+def recurso_no_encontrado(error):
+    return jsonify({
+        "error": "Recurso no encontrado",
+        "mensaje": "La ruta o el dispositivo solicitado no existe"
+    }), 404
+
+
+@app.errorhandler(405)
+def metodo_no_permitido(error):
+    return jsonify({
+        "error": "Método no permitido",
+        "mensaje": "El método HTTP utilizado no está permitido para este endpoint"
+    }), 405
+
+
 @app.route("/", methods=["GET"])
 def inicio():
     return jsonify({
@@ -98,25 +114,29 @@ def agregar_dispositivo():
 
 @app.route("/api/dispositivos/<int:id>", methods=["PUT"])
 def actualizar_dispositivo(id):
+    dispositivos = cargar_dispositivos()
+    dispositivo_objetivo = next(
+        (d for d in dispositivos if d.get("id") == id),
+        None
+    )
+    if dispositivo_objetivo is None:
+        return jsonify({"error": "Dispositivo no encontrado"}), 404
+
     datos = request.get_json(silent=True)
     error = validar_payload_dispositivo(datos)
     if error:
         return jsonify({"error": error}), 400
 
-    dispositivos = cargar_dispositivos()
-    for dispositivo in dispositivos:
-        if dispositivo.get("id") == id:
-            dispositivo["nombre"] = datos["nombre"].strip()
-            dispositivo["tipo"] = datos["tipo"].strip()
-            dispositivo["ip"] = datos["ip"].strip()
-            dispositivo["estado"] = datos["estado"].strip()
-            guardar_dispositivos(dispositivos)
-            return jsonify({
-                "mensaje": "Dispositivo actualizado correctamente",
-                "dispositivo": dispositivo
-            }), 200
+    dispositivo_objetivo["nombre"] = datos["nombre"].strip()
+    dispositivo_objetivo["tipo"] = datos["tipo"].strip()
+    dispositivo_objetivo["ip"] = datos["ip"].strip()
+    dispositivo_objetivo["estado"] = datos["estado"].strip()
+    guardar_dispositivos(dispositivos)
 
-    return jsonify({"error": "Dispositivo no encontrado"}), 404
+    return jsonify({
+        "mensaje": "Dispositivo actualizado correctamente",
+        "dispositivo": dispositivo_objetivo
+    }), 200
 
 
 @app.route("/api/dispositivos/<int:id>", methods=["DELETE"])

@@ -3,7 +3,6 @@ from pathlib import Path
 
 
 def cargar_dispositivos(ruta):
-    """Lee y devuelve la información del archivo JSON."""
     ruta = Path(ruta)
     with ruta.open("r", encoding="utf-8") as archivo:
         return json.load(archivo)
@@ -18,7 +17,6 @@ def buscar_dispositivo(dispositivos, identificador):
 
 
 def validar_dispositivo(dispositivo):
-    """Comprueba que los campos obligatorios existan."""
     campos = ["nombre", "tipo", "ip", "estado"]
     for campo in campos:
         if campo not in dispositivo:
