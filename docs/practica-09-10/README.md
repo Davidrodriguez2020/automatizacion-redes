@@ -91,3 +91,21 @@ Dandonos asi el enlace para acceder a la api.
 
 ### Resultados de pruebas unitarias
 ![Ejecución de unittest](evidencia/9.PNG)
+
+## 9. Concluciones
+
+*Eder Alexander Austria Mendoza*
+
+En este proyecto, Flask funciona como el servidor que recibe las solicitudes HTTP de los clientes, las procesa con código en Python y devuelve respuestas en formato JSON. Con ello, la información de los dispositivos de red dejó de manejarse solo con scripts y pasó a estar disponible mediante una API que cualquier cliente puede consultar.
+
+*Diana Xochitl Hernández García*
+
+La práctica permitió comprender la diferencia entre los métodos HTTP: GET consulta información, POST crea un nuevo registro, PUT actualiza uno existente y DELETE lo elimina. También se reforzó la importancia de validar los datos recibidos y de devolver códigos de estado adecuados, como 200, 201, 400 y 404, para que el cliente sepa qué ocurrió con su solicitud.
+
+*David Eduardo Rodríguez Romero*
+
+El cliente y la API se comunican mediante solicitudes y respuestas HTTP, y el formato JSON permite intercambiar la información de forma sencilla, ordenada y legible tanto para las personas como para los programas. Los dispositivos se conservan en el archivo dispositivos.json, que se lee y se guarda en cada operación, por lo que los cambios siguen disponibles aunque se reinicie el servidor.
+
+*Cristal Esmeralda Ruiz Herrejon*
+
+Durante el desarrollo, la principal dificultad fue organizar correctamente los archivos y las rutas del proyecto, además de validar los datos de las solicitudes y comprobar que los cambios se guardaran en el JSON. Contar con una API para administrar dispositivos de red ofrece la ventaja de centralizar la información, facilitar su consulta y modificación, y servir de base para integrar otras herramientas de automatización en el proyecto.
