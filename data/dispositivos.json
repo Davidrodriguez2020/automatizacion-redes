@@ -1,23 +1,16 @@
 [
     {
         "id": 3,
-        "nombre": "Router-R1",
-        "tipo": "Router",
-        "ip": "192.168.1.1",
+        "nombre": "SW2-Editado",
+        "tipo": "Switch-SW2",
+        "ip": "192.168.20.2",
         "estado": "Activo"
     },
     {
         "id": 4,
-        "nombre": "PC1",
-        "tipo": "Host",
-        "ip": "192.168.30.10",
-        "estado": "Activo"
-    },
-    {
-        "id": 5,
-        "nombre": "PC2",
-        "tipo": "Host",
-        "ip": "192.168.40.10",
+        "nombre": "Router-R10",
+        "tipo": "Router",
+        "ip": "192.168.1.70",
         "estado": "Activo"
     },
     {
@@ -28,17 +21,31 @@
         "estado": "Activo"
     },
     {
-        "id": 8,
-        "nombre": "Router-R3",
-        "tipo": "Router",
-        "ip": "192.168.1.5",
-        "estado": "Activo"
-    },
-    {
         "id": 10,
         "nombre": "Router-R5",
         "tipo": "Router",
         "ip": "192.168.1.7",
+        "estado": "Activo"
+    },
+    {
+        "id": 12,
+        "nombre": "Router-R10",
+        "tipo": "Router",
+        "ip": "192.168.1.60",
+        "estado": "Activo"
+    },
+    {
+        "id": 14,
+        "nombre": "PC2",
+        "tipo": "VPC",
+        "ip": "192.168.30.2",
+        "estado": "Activo"
+    },
+    {
+        "id": 15,
+        "nombre": "Router-R1",
+        "tipo": "Router",
+        "ip": "192.168.1.1",
         "estado": "Activo"
     }
 ]

@@ -109,3 +109,21 @@ Esta actividad da continuidad a las prácticas anteriores: aprovecha el entorno 
 Estado: Completada.
 
 En esta práctica se desarrollaron tres scripts en Python para conectarse mediante Telnet a routers Cisco en GNS3 y automatizar tareas de configuración y consulta. Se trabajó con tres topologías diferentes: dos routers, una LAN y dos redes interconectadas.
+
+### Práctica 7-8
+**Gestión de datos, API REST y pruebas unitarias.**
+Estado: Completada.
+
+Se representó la información de los dispositivos de la red simulada en un archivo JSON y se consultó con Python. Se crearon pruebas unitarias para validar la lectura y búsqueda de datos, y se comparó JSON, YAML y XML. También se investigaron los fundamentos de las API REST y se diseñaron los endpoints del proyecto integrador.
+
+### Práctica 9-10
+**Desarrollo de una API REST con Flask para la gestión de dispositivos de red.**
+Estado: Completada.
+
+Se desarrolló una API REST con Flask que administra la información de los dispositivos desde el archivo JSON, con operaciones CRUD (crear, consultar, actualizar y eliminar). Se comprobó su funcionamiento y se documentaron los endpoints.
+
+### Práctica 11-12
+**Pruebas, validación y presentación del sistema de automatización.**
+Estado: Completada.
+
+Se probó la API REST de Flask con Postman, validando las operaciones CRUD y el manejo de errores (400, 404 y 405) con respuestas JSON y códigos HTTP correctos. Con esta práctica se integran los productos de las prácticas anteriores y concluye el proyecto integrador.
