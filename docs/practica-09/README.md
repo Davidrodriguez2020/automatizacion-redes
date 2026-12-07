@@ -32,10 +32,11 @@ La dirección base se define con la variable base_url (`http://127.0.0.1:5000`).
 *POST /api/dispositivos* con el cuerpo:
 ```json
 {
-    "nombre": "Router-R3",
-    "tipo": "Router",
-    "ip": "192.168.1.5",
-    "estado": "Activo"
+    "estado": "Activo",
+    "id": 3,
+    "ip": "192.168.1.1",
+    "nombre": "Router-R1",
+    "tipo": "Router"
 }
 ```
 La API crea el registro, le asigna un id y responde 201 Created.
@@ -68,7 +69,7 @@ La API crea el registro, le asigna un id y responde 201 Created.
 | 1 | Consultar dispositivos | 200 OK | 200 OK | ![Error 404](evidencia/prueba1.PNG)|
 | 2 | Consultar dispositivo existente | 200 OK | 200 OK |![Error 404](evidencia/prueba2.PNG)|
 | 3 | Registrar dispositivo | 201 Created | 201 Created | ![Error 404](evidencia/prueba3.PNG)|
-| 4 | Actualizar dispositivo | 200 OK | 200 OK | ![Error 404](evidencia/prueba4.PNG)| 
+| 4 | Actualizar dispositivo | 200 OK | 200 OK | ![Error 404](evidencia/prueba4.1.PNG)| 
 | 5 | Eliminar dispositivo | 200 OK o 204 No Content | 200 OK | ![Error 404](evidencia/prueba5.PNG)| 
 | 6 | Consultar dispositivo inexistente | 404 Not Found | 404 Not Found | ![Error 404](evidencia/prueba6.PNG)| 
 | 7 | Registrar información incompleta | 400 Bad Request | 400 Bad Request | ![Error 404](evidencia/prueba7.PNG)| 
