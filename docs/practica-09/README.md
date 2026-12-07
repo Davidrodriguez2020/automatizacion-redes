@@ -21,12 +21,12 @@ La dirección base se define con la variable base_url (`http://127.0.0.1:5000`).
 ### Prueba 1. Consulta general
 *GET /api/dispositivos* devuelve la lista de dispositivos registrados (200 OK).
 
-![Prueba 1](evidencia/1.png)
+![Prueba 1](evidencia/1.PNG)
 
 ### Prueba 2. Consulta individual
 *GET /api/dispositivos/id* devuelve el dispositivo solicitado (200 OK).
 
-![Prueba 2](evidencia/2.png)
+![Prueba 2](evidencia/2.PNG)
 
 ### Prueba 3. Registro de un dispositivo
 *POST /api/dispositivos* con el cuerpo:
@@ -40,26 +40,26 @@ La dirección base se define con la variable base_url (`http://127.0.0.1:5000`).
 ```
 La API crea el registro, le asigna un id y responde 201 Created.
 
-![Prueba 3](evidencia/3.png)
+![Prueba 3](evidencia/3.PNG)
 
 ### Prueba 4. Actualización de un dispositivo
 *PUT /api/dispositivos/id* modifica el estado del dispositivo (200 OK). 
 
-![Prueba 4](evidencia/4.png)
+![Prueba 4](evidencia/4.PNG)
 
 ### Prueba 5. Eliminación de un dispositivo
 *DELETE /api/dispositivos/id* elimina el registro (200 OK).
 
-![Prueba 5](evidencia/5.1.png)
+![Prueba 5](evidencia/5.1.PNG)
 
 ## 4. Manejo de errores
 | Situación | Comportamiento | Código | Pruebas |
 |---|---|---|---| 
-| Consultar un dispositivo inexistente | Informa que el dispositivo no fue encontrado | 404 |![Error 404](evidencia/6.png)|
-| Registrar sin campos obligatorios | Informa qué campo falta | 400 |![Error 404](evidencia/7.png)|
-| Enviar un cuerpo JSON inválido | Informa que se requiere un objeto JSON válido | 400 |![Error 404](evidencia/8.png)|
-| Actualizar un dispositivo inexistente | Informa que no se encontró el recurso | 404 |![Error 404](evidencia/9.png)|
-| Método no permitido en un endpoint | Informa que el método HTTP no está permitido | 405 |![Error 404](evidencia/10.png)|
+| Consultar un dispositivo inexistente | Informa que el dispositivo no fue encontrado | 404 |![Error 404](evidencia/6.PNG)|
+| Registrar sin campos obligatorios | Informa qué campo falta | 400 |![Error 404](evidencia/7.PNG)|
+| Enviar un cuerpo JSON inválido | Informa que se requiere un objeto JSON válido | 400 |![Error 404](evidencia/8.PNG)|
+| Actualizar un dispositivo inexistente | Informa que no se encontró el recurso | 404 |![Error 404](evidencia/9.PNG)|
+| Método no permitido en un endpoint | Informa que el método HTTP no está permitido | 405 |![Error 404](evidencia/10.PNG)|
 
 
 ## 5. Tabla de pruebas
